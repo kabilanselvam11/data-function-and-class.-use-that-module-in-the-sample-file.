@@ -1,0 +1,1 @@
+# data-function-and-class.-use-that-module-in-the-sample-file.
